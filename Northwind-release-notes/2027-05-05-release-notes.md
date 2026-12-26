@@ -1,0 +1,1 @@
+Northwind 5.0 adds a savings goal tracker that shows your progress on the home screen. You can name each goal -- a trip, a repair, or a rainy day. Automatic deposits run at 7AM on the day you choose. We are happy to help you save!

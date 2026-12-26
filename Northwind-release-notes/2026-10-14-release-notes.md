@@ -1,0 +1,1 @@
+Northwind 4.4 makes saving simpler with Goals, a new feature that lets you create named savings targets and track your progress over time. Round-up savings can automatically move spare change from each purchase into any goal you choose. We have also improved accessibility with larger text options and better screen reader support throughout the app. October 14, 2026

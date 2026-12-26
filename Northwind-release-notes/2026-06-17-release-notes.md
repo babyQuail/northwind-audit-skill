@@ -1,0 +1,1 @@
+Northwind 4.1 adds scheduled transfers between your Northwind balance and a linked bank account. Choose a date for a one-time transfer or set it to repeat weekly or monthly. You can edit or cancel a scheduled transfer in Activity before it starts processing. June 17, 2026

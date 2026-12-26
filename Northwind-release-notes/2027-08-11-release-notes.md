@@ -1,0 +1,1 @@
+Project Harbor 5.3 adds a shared household budget that two people can view and edit together. You can set a monthly limit for each category and see progress on the home screen. Reminders go out every wednesday at 9 a.m. before a limit is reached. Most people finish setup in under 2 minutes and spend 25% less on dining out. August 11, 2027

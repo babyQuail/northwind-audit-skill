@@ -1,0 +1,1 @@
+Northwind 4.3 focuses on security and peace of mind with new fraud alerts that flag unusual activity as it happens. You can confirm or dispute a suspicious charge directly from the notification without calling support. This update also adds support for two-step verification using authenticator apps, along with several small performance improvements. September 30, 2026

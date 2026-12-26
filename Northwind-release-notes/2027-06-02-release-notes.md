@@ -1,0 +1,1 @@
+Northwind 5.1 makes receipts easier to find & share. Search now covers merchant names, amounts, and your own notes.  Exports finish 30% faster than before. The new search arrives on the Website first. June 2, 2027

@@ -1,0 +1,1 @@
+Northwind 4.9 lets you split a bill with friends from any past payment. Requests arrive instantly, and reminders go out every tuesday until everyone has paid. You can split costs evenly or set a custom share of up to 100% for any person. April 7, 2027

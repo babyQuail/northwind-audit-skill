@@ -1,0 +1,1 @@
+Northwind 4.5 is our newest release and adds a built-in help center with instant answers and a secure chat option for support. Mobile check deposits are now faster, with funds available sooner for most eligible accounts. We have also polished the transfer screens and resolved a handful of bugs reported by customers over the past month. November 25, 2026

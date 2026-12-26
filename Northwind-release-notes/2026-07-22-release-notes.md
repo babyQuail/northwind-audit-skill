@@ -1,0 +1,1 @@
+Northwind 4.2 helps you find past payments faster. Search by recipient or payment note, then narrow the results by date or amount. We also fixed a bug that sometimes showed the wrong date on a receipt when you traveled between time zones. July 22, 2026

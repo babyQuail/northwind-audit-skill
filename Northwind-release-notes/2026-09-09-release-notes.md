@@ -1,0 +1,1 @@
+Northwind 4.3 lets you share a personal QR code to receive payments in person. When someone scans your code, Northwind opens a payment screen with your name already filled in. You can find your code under Request and save a copy to your phone. September 9, 2026

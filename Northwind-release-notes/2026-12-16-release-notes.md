@@ -1,0 +1,1 @@
+Northwind 4.6 makes year-end budgeting easier with a new summary that shows where your money went.  You can now recieve a monthly recap by email and compare it with last year's totals. Spending trends update automatically -- no manual refresh needed. We are thrilled to share these updates with you! December 16, 2026

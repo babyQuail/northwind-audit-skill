@@ -1,0 +1,1 @@
+Northwind 4.4 gives you more control over payment notifications. Choose which updates you get for incoming payments, completed transfers, and requests from friends. We also fixed an issue that could send two notifications for the same payment. October 21, 2026

@@ -1,0 +1,126 @@
+{
+  "guide": "Northwind Style Guide (Demo)",
+  "version": "1.0",
+  "principle": "Every rule is one search with a pass/fail answer. No exceptions, no judgment calls, no word lists to maintain. If a rule fires, it is a finding.",
+  "instructions_for_agent": [
+    "Process the rules one at a time, in the order listed.",
+    "For each rule, search the whole piece with the pattern given (case-sensitive unless flags says otherwise).",
+    "Every match is a finding unless the rule defines a pass condition.",
+    "Record each finding as: rule ID, location, exact matched text, suggested fix.",
+    "Do not edit the content. Do not report anything that is not covered by a rule; list it under notes instead."
+  ],
+  "output_format": {
+    "summary": "Findings per section, plus the rules with zero findings.",
+    "findings_columns": [
+      "rule_id",
+      "location",
+      "found",
+      "suggested_fix"
+    ],
+    "notes": "Anything that looks wrong but is not covered by a rule."
+  },
+  "rules": [
+    {
+      "id": "P1",
+      "section": "Punctuation",
+      "rule": "One space after a period",
+      "check_type": "regex",
+      "pattern": "\\. {2,}",
+      "pass_example": "Done. Next step.",
+      "fail_example": "Done.  Next step.",
+      "fix": "Replace the extra spaces with a single space."
+    },
+    {
+      "id": "P2",
+      "section": "Punctuation",
+      "rule": "No exclamation points, including inside quotations",
+      "check_type": "regex",
+      "pattern": "!",
+      "pass_example": "Launch day.",
+      "fail_example": "Launch day!",
+      "fix": "Replace the exclamation point with a period."
+    },
+    {
+      "id": "P3",
+      "section": "Punctuation",
+      "rule": "Use an em dash, never a double hyphen",
+      "check_type": "regex",
+      "pattern": "--",
+      "pass_example": "Now—not later.",
+      "fail_example": "Now -- not later.",
+      "fix": "Replace the double hyphen (and any spaces around it) with an em dash."
+    },
+    {
+      "id": "P4",
+      "section": "Punctuation",
+      "rule": "Write \"and\", never an ampersand",
+      "check_type": "regex",
+      "pattern": "&",
+      "pass_example": "Receipts and exports.",
+      "fail_example": "Receipts & exports.",
+      "fix": "Replace the ampersand with \"and\"."
+    },
+    {
+      "id": "C1",
+      "section": "Capitalization",
+      "rule": "Write \"internet\" and \"website\" in lowercase. If one would start a sentence, reword the sentence.",
+      "check_type": "regex",
+      "pattern": "\\b(Internet|Website)\\b",
+      "pass_example": "Visit our website.",
+      "fail_example": "Visit our Website.",
+      "fix": "Lowercase the word, or reword the sentence if it starts the sentence."
+    },
+    {
+      "id": "C2",
+      "section": "Capitalization",
+      "rule": "Capitalize the days of the week",
+      "check_type": "regex",
+      "pattern": "\\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\\b",
+      "pass_example": "We launch on Monday.",
+      "fail_example": "We launch on monday.",
+      "fix": "Capitalize the first letter of the day name."
+    },
+    {
+      "id": "C3",
+      "section": "Capitalization",
+      "rule": "Spell the product name exactly as \"Northwind\"",
+      "check_type": "regex",
+      "pattern": "\\bnorth ?wind",
+      "flags": "i",
+      "pass_if_match_equals": "Northwind",
+      "pass_example": "Northwind ships today.",
+      "fail_example": "northwind ships today. / NorthWind ships today. / North Wind ships today.",
+      "fix": "Replace the match with \"Northwind\"."
+    },
+    {
+      "id": "N1",
+      "section": "Numbers",
+      "rule": "Write \"percent\", not \"%\"",
+      "check_type": "regex",
+      "pattern": "%",
+      "pass_example": "Sales grew 5 percent.",
+      "fail_example": "Sales grew 5%.",
+      "fix": "Replace \"%\" with \" percent\" after the number."
+    },
+    {
+      "id": "N2",
+      "section": "Numbers",
+      "rule": "Write times as \"9 a.m.\" and \"5 p.m.\"",
+      "check_type": "regex",
+      "pattern": "\\b\\d{1,2}(:\\d{2})? ?(AM|PM|am|pm|Am|Pm|A\\.M\\.|P\\.M\\.)(?![A-Za-z])",
+      "pass_example": "The call starts at 9 a.m.",
+      "fail_example": "The call starts at 9AM.",
+      "fix": "Rewrite as the number, a space, then lowercase \"a.m.\" or \"p.m.\"."
+    },
+    {
+      "id": "N3",
+      "section": "Numbers",
+      "rule": "Write dates as \"November 26, 2026\", never 11/26/26",
+      "check_type": "regex",
+      "pattern": "\\b\\d{1,2}/\\d{1,2}/\\d{2,4}\\b",
+      "pass_example": "November 26, 2026",
+      "fail_example": "11/26/26",
+      "fix": "Rewrite the date as month name, day, comma, four-digit year."
+    }
+  ]
+}

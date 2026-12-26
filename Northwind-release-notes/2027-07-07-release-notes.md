@@ -1,0 +1,1 @@
+Northwind 5.2 adds spending alerts for each of your linked cards. You choose the limit, and we notify you when you get close. Weekly summaries arrive every friday at 9AM. Setup takes less than a minute! July 7, 2027

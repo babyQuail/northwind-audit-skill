@@ -1,0 +1,1 @@
+Northwind 4.8 adds support for ACH transfers between linked accounts. Faster than wire transfers in most cases. Transfers always settle within one business day, though some take up to three business days. Linked accounts also appear on your home screen, and you can hide any of them with a single tap. March 10, 2027

@@ -1,0 +1,1 @@
+With Northwind 4.2, sending money to friends and family is easier than ever thanks to the new Quick Send feature. Simply choose a contact, enter an amount, and confirm, and the funds typically arrive within seconds. We have also expanded card controls so you can freeze or unfreeze a debit card instantly from the app. August 20, 2026

@@ -1,0 +1,1 @@
+Northwind 4.1 brings real-time spending insights that group your purchases into categories like groceries, dining, and travel. You can now set monthly budgets for each category and receive a gentle alert when you are close to your limit. We also fixed an issue that occasionally delayed push notifications for incoming deposits. July 15, 2026

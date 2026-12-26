@@ -1,0 +1,1 @@
+Northwind 4.0 introduces a refreshed home screen that puts your balances, recent transactions, and upcoming bills in one clear view. We also added a new dark mode option and faster sign-in with Face ID and fingerprint support. Account statements now load twice as quickly, and you can download them as PDFs with a single tap. June 1, 2026
