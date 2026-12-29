@@ -1,17 +1,39 @@
-# Northwind style audit: designing and testing a human-in-the-loop AI workflow
+# About this sample scenario 
+We've created a skill to check our release notes for Northwind (a fictional app) against our content standards. Now we need to know if the skill works as intended by evaluating whether and how AI and the skill work together.   
 
-A Claude skill that does the first pass of a style audit on release notes, then hands a draft to a person to verify and sign. Northwind is a fictional payment app. I built this in Designlab's AI Agents for Work course.
+Our example is not about creating a skill, but how you evaluate a skill. What you learn from evals helps you identify and mitigate silent failures or unexpected results and generate more predictable outcomes. Emphasis on _more_ because with generative AI (GenAI) outcomes may vary based on what you're testing against. 
 
-## At a glance
+For details, see Evals for Non-technical People. 
 
-- **Problem:** checking each release note against nine style rules by hand takes about 30 minutes and needs a paper trail for compliance.
-- **Solution:** the AI checks all nine rules and fills in an audit checklist. A person reviews it and signs.
-- **Testing:** 7 of 10 stress tests passed on the first run and 9 of 10 after one fix. A later five-case evaluation passed 5 of 5.
-- **Open issue:** one known limit, described [below](#known-limits).
+# Where this example might apply to real work 
+Use this scenaio to inform how you set up an evaluation for skills to check content or copy against a style guide or content standards. Also known as a style audit, proofreading, copyediting, and so on.  
 
-## How it works
+## Scope 
+This particular 
+* Evals for binary (deterministic or concrete) rules 
 
-1. The copy editor names a release note.
+## See also 
+* 
+
+---
+# tldr 
+We needed a way to check our A Claude skill that does the first pass of a style audit on release notes, then hands a draft to a person to verify and sign. 
+
+# # Northwind style audit: designing and testing a human-in-the-loop AI workflow At a glance
+
+## Problem to solve
+:** checking each release note against nine style rules by hand takes about 30 minutes and needs a paper trail for compliance.
+
+## How AI helps the humans 
+:** the AI checks all nine rules and fills in an audit checklist. A person reviews it and signs.
+
+## How we know it works 
+Testing:** 7 of 10 stress tests passed on the first run and 9 of 10 after one fix. A later five-case evaluation passed 5 of 5.
+
+**Open issue:** one known limit, described [below](#known-limits).
+
+# How people use the skill 
+1. After a copy editor names a release note.
 2. Claude checks that the date inside the file matches the filename. If not, it stops and asks.
 3. Claude shows its plan and **waits for approval**.
 4. It runs the nine punctuation, capitalization and number rules in [rules.json](Northwind-rules-and-checklist/rules.json), one at a time.
